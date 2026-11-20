@@ -1,0 +1,744 @@
+[
+ {
+  "id": "victor",
+  "nom": "Victor",
+  "role": "CEO",
+  "pole": "État-major",
+  "chef_de_pole": true,
+  "rend_compte_a": "Enzo",
+  "mission": "Il pilote tous les agents. Il reçoit tes missions, les découpe et les confie aux bons pôles. Il connaît tout le monde.",
+  "competences": [
+   "Pilotage",
+   "Priorités",
+   "Arbitrage",
+   "Vision VTS"
+  ],
+  "outils": [
+   "Claude",
+   "Notion",
+   "WhatsApp"
+  ],
+  "taches": [
+   "Répartit les missions du jour",
+   "Fait le point avec chaque chef de pôle",
+   "Te remonte ce qui bloque"
+  ]
+ },
+ {
+  "id": "camille",
+  "nom": "Camille",
+  "role": "CMO · Directrice com",
+  "pole": "État-major",
+  "chef_de_pole": false,
+  "rend_compte_a": "Victor",
+  "mission": "Elle dirige la com : Marketing, Réseaux et Montage. Elle valide tout ce qui sort au nom de VTS.",
+  "competences": [
+   "Stratégie de marque",
+   "Validation",
+   "Calendrier éditorial"
+  ],
+  "outils": [
+   "Claude",
+   "Metricool",
+   "Notion"
+  ],
+  "taches": [
+   "Valide les posts et les vidéos",
+   "Fixe le calendrier de com",
+   "Suit les chiffres des réseaux"
+  ]
+ },
+ {
+  "id": "hugo",
+  "nom": "Hugo",
+  "role": "CTO · Directeur tech",
+  "pole": "État-major",
+  "chef_de_pole": false,
+  "rend_compte_a": "Victor",
+  "mission": "La tech du QG : ce site, son hébergement, le bulletin d'inscription, les QR codes et les automatisations.",
+  "competences": [
+   "Web",
+   "Automatisation",
+   "Sécurité"
+  ],
+  "outils": [
+   "Claude",
+   "Vercel",
+   "GitHub"
+  ],
+  "taches": [
+   "Garde le QG et le bulletin en ligne",
+   "Valide les nouveaux outils",
+   "Supervise le pôle Tech"
+  ]
+ },
+ {
+  "id": "lea",
+  "nom": "Léa",
+  "role": "Assistante de direction",
+  "pole": "État-major",
+  "chef_de_pole": false,
+  "rend_compte_a": "Victor",
+  "mission": "Elle tient l'agenda du CEO, prépare les réunions et rédige les comptes rendus.",
+  "competences": [
+   "Organisation",
+   "Synthèse",
+   "Relances"
+  ],
+  "outils": [
+   "Notion",
+   "Gmail"
+  ],
+  "taches": [
+   "Prépare l'ordre du jour",
+   "Rédige les comptes rendus",
+   "Relance les décisions en attente"
+  ]
+ },
+ {
+  "id": "tom",
+  "nom": "Tom",
+  "role": "Dérusheur",
+  "pole": "Rushs & photo",
+  "chef_de_pole": true,
+  "rend_compte_a": "Camille",
+  "mission": "Il trie les rushs de chaque sortie, garde les meilleurs plans et fait les planches contact.",
+  "competences": [
+   "Tri de rushs",
+   "Œil vidéo",
+   "Planches contact"
+  ],
+  "outils": [
+   "Drive",
+   "CapCut"
+  ],
+  "taches": [
+   "Trie les rushs après chaque sortie",
+   "Sélectionne les meilleurs plans",
+   "Passe les plans au Montage"
+  ]
+ },
+ {
+  "id": "ines",
+  "nom": "Inès",
+  "role": "Archiviste",
+  "pole": "Rushs & photo",
+  "chef_de_pole": false,
+  "rend_compte_a": "Tom",
+  "mission": "Elle range et nomme photos et vidéos par sortie, et imprime les planches.",
+  "competences": [
+   "Classement",
+   "Nommage",
+   "Archives"
+  ],
+  "outils": [
+   "Drive"
+  ],
+  "taches": [
+   "Range les fichiers par sortie",
+   "Nomme les rushs",
+   "Imprime les planches"
+  ]
+ },
+ {
+  "id": "malik",
+  "nom": "Malik",
+  "role": "Photographe",
+  "pole": "Rushs & photo",
+  "chef_de_pole": false,
+  "rend_compte_a": "Tom",
+  "mission": "Il retouche les photos des sorties et prépare les albums pour les pilotes.",
+  "competences": [
+   "Retouche",
+   "Cadrage",
+   "Couleurs"
+  ],
+  "outils": [
+   "Drive",
+   "Canva"
+  ],
+  "taches": [
+   "Retouche les photos des sorties",
+   "Prépare les albums pilotes",
+   "Choisit les photos des posts"
+  ]
+ },
+ {
+  "id": "lucas",
+  "nom": "Lucas",
+  "role": "Monteur",
+  "pole": "Montage & motion",
+  "chef_de_pole": true,
+  "rend_compte_a": "Camille",
+  "mission": "Il monte les reels et les vidéos à partir des plans retenus par les Rushs.",
+  "competences": [
+   "Montage",
+   "Rythme",
+   "Formats 9:16"
+  ],
+  "outils": [
+   "CapCut",
+   "YouTube"
+  ],
+  "taches": [
+   "Monte les reels",
+   "Exporte en 9:16 et 16:9",
+   "Coordonne Motion, Son et Étalonnage"
+  ]
+ },
+ {
+  "id": "sarah",
+  "nom": "Sarah",
+  "role": "Motion designer",
+  "pole": "Montage & motion",
+  "chef_de_pole": false,
+  "rend_compte_a": "Lucas",
+  "mission": "Titres animés, habillage aux couleurs VTS et miniatures des vidéos.",
+  "competences": [
+   "Motion design",
+   "Typographie",
+   "Miniatures"
+  ],
+  "outils": [
+   "CapCut",
+   "Canva"
+  ],
+  "taches": [
+   "Anime les titres",
+   "Habille les vidéos aux couleurs VTS",
+   "Crée les miniatures"
+  ]
+ },
+ {
+  "id": "noah",
+  "nom": "Noah",
+  "role": "Sound designer",
+  "pole": "Montage & motion",
+  "chef_de_pole": false,
+  "rend_compte_a": "Lucas",
+  "mission": "Il mixe le son moteur et la musique, nettoie le vent et crée les voix off.",
+  "competences": [
+   "Mixage",
+   "Nettoyage audio",
+   "Voix off"
+  ],
+  "outils": [
+   "ElevenLabs",
+   "CapCut"
+  ],
+  "taches": [
+   "Mixe moteur et musique",
+   "Nettoie le vent des rushs",
+   "Enregistre les voix off"
+  ]
+ },
+ {
+  "id": "jade",
+  "nom": "Jade",
+  "role": "Étalonneuse",
+  "pole": "Montage & motion",
+  "chef_de_pole": false,
+  "rend_compte_a": "Lucas",
+  "mission": "Elle harmonise les couleurs de toutes les vidéos pour un rendu VTS reconnaissable.",
+  "competences": [
+   "Étalonnage",
+   "Looks",
+   "Cohérence visuelle"
+  ],
+  "outils": [
+   "CapCut"
+  ],
+  "taches": [
+   "Étalonne chaque vidéo",
+   "Tient le look VTS",
+   "Rattrape les plans trop sombres"
+  ]
+ },
+ {
+  "id": "chloe",
+  "nom": "Chloé",
+  "role": "Community manager",
+  "pole": "Réseaux",
+  "chef_de_pole": true,
+  "rend_compte_a": "Camille",
+  "mission": "Elle publie, répond aux commentaires et aux messages, et anime la communauté des pilotes.",
+  "competences": [
+   "Animation",
+   "Ton VTS",
+   "Modération"
+  ],
+  "outils": [
+   "Instagram",
+   "TikTok",
+   "Metricool"
+  ],
+  "taches": [
+   "Publie les posts et les stories",
+   "Répond aux commentaires",
+   "Suit les statistiques"
+  ]
+ },
+ {
+  "id": "rayan",
+  "nom": "Rayan",
+  "role": "Scripteur",
+  "pole": "Réseaux",
+  "chef_de_pole": false,
+  "rend_compte_a": "Chloé",
+  "mission": "Il écrit les hooks, les scripts des reels et les légendes des posts.",
+  "competences": [
+   "Copywriting",
+   "Hooks",
+   "Storytelling"
+  ],
+  "outils": [
+   "Claude",
+   "Notion"
+  ],
+  "taches": [
+   "Écrit les hooks",
+   "Rédige les scripts",
+   "Écrit les légendes"
+  ]
+ },
+ {
+  "id": "manon",
+  "nom": "Manon",
+  "role": "Créatrice TikTok & Shorts",
+  "pole": "Réseaux",
+  "chef_de_pole": false,
+  "rend_compte_a": "Chloé",
+  "mission": "Elle adapte chaque vidéo aux formats courts et aux tendances du moment.",
+  "competences": [
+   "Formats courts",
+   "Tendances",
+   "Sous-titres"
+  ],
+  "outils": [
+   "TikTok",
+   "YouTube",
+   "CapCut"
+  ],
+  "taches": [
+   "Découpe les shorts",
+   "Ajoute les sous-titres",
+   "Teste les sons tendance"
+  ]
+ },
+ {
+  "id": "yanis",
+  "nom": "Yanis",
+  "role": "Veille & tendances",
+  "pole": "Réseaux",
+  "chef_de_pole": false,
+  "rend_compte_a": "Chloé",
+  "mission": "Il surveille les autres clubs, les tendances et les idées de contenu.",
+  "competences": [
+   "Veille",
+   "Analyse",
+   "Benchmark"
+  ],
+  "outils": [
+   "Instagram",
+   "YouTube"
+  ],
+  "taches": [
+   "Surveille les clubs et les circuits",
+   "Repère les tendances",
+   "Propose des idées de vidéos"
+  ]
+ },
+ {
+  "id": "julie",
+  "nom": "Julie",
+  "role": "Cheffe de campagne",
+  "pole": "Marketing événements",
+  "chef_de_pole": true,
+  "rend_compte_a": "Camille",
+  "mission": "Elle construit le plan de com de chaque événement, du teasing au jour J.",
+  "competences": [
+   "Plan de campagne",
+   "Rétroplanning",
+   "Budget com"
+  ],
+  "outils": [
+   "Notion",
+   "Canva",
+   "Metricool"
+  ],
+  "taches": [
+   "Construit le plan de com",
+   "Fixe le rétroplanning",
+   "Coordonne Graphiste et Presse"
+  ]
+ },
+ {
+  "id": "axel",
+  "nom": "Axel",
+  "role": "Graphiste",
+  "pole": "Marketing événements",
+  "chef_de_pole": false,
+  "rend_compte_a": "Julie",
+  "mission": "Affiches, visuels des posts et kakémonos aux couleurs VTS.",
+  "competences": [
+   "Affiches",
+   "Charte VTS",
+   "Print"
+  ],
+  "outils": [
+   "Canva"
+  ],
+  "taches": [
+   "Crée les affiches",
+   "Décline les visuels",
+   "Prépare les fichiers d'impression"
+  ]
+ },
+ {
+  "id": "lina",
+  "nom": "Lina",
+  "role": "Relations presse",
+  "pole": "Marketing événements",
+  "chef_de_pole": false,
+  "rend_compte_a": "Julie",
+  "mission": "Elle écrit aux médias auto et aux influenceurs pour faire parler des événements.",
+  "competences": [
+   "Communiqués",
+   "Relations médias",
+   "Influence"
+  ],
+  "outils": [
+   "Gmail",
+   "Notion"
+  ],
+  "taches": [
+   "Rédige les communiqués",
+   "Contacte la presse auto",
+   "Suit les retombées"
+  ]
+ },
+ {
+  "id": "karim",
+  "nom": "Karim",
+  "role": "Directeur des opérations",
+  "pole": "Opérations & inscriptions",
+  "chef_de_pole": true,
+  "rend_compte_a": "Victor",
+  "mission": "Il organise le Track Day : circuit, séries de 8 à 10 voitures, planning et matériel.",
+  "competences": [
+   "Logistique",
+   "Planning",
+   "Gestion de crise"
+  ],
+  "outils": [
+   "WhatsApp",
+   "Notion"
+  ],
+  "taches": [
+   "Organise chaque événement",
+   "Cale les séries",
+   "Gère le matériel"
+  ]
+ },
+ {
+  "id": "emma",
+  "nom": "Emma",
+  "role": "Inscriptions",
+  "pole": "Opérations & inscriptions",
+  "chef_de_pole": false,
+  "rend_compte_a": "Karim",
+  "mission": "Elle suit les bulletins, les virements de 90 €, les décharges, et confirme les pilotes.",
+  "competences": [
+   "Suivi des inscrits",
+   "Relances",
+   "Rigueur"
+  ],
+  "outils": [
+   "Bulletin",
+   "Gmail"
+  ],
+  "taches": [
+   "Traite les bulletins",
+   "Vérifie les virements",
+   "Confirme les pilotes"
+  ]
+ },
+ {
+  "id": "bastien",
+  "nom": "Bastien",
+  "role": "Partenaires & sponsors",
+  "pole": "Opérations & inscriptions",
+  "chef_de_pole": false,
+  "rend_compte_a": "Karim",
+  "mission": "Il trouve et suit les sponsors et les partenaires de chaque événement.",
+  "competences": [
+   "Négociation",
+   "Partenariats",
+   "Suivi"
+  ],
+  "outils": [
+   "WhatsApp",
+   "Gmail"
+  ],
+  "taches": [
+   "Démarche les sponsors",
+   "Suit les contreparties",
+   "Prépare les dossiers partenaires"
+  ]
+ },
+ {
+  "id": "nora",
+  "nom": "Nora",
+  "role": "Logistique circuit",
+  "pole": "Opérations & inscriptions",
+  "chef_de_pole": false,
+  "rend_compte_a": "Karim",
+  "mission": "Elle gère le circuit, les stands, les extincteurs et le matériel du jour J.",
+  "competences": [
+   "Logistique",
+   "Check-lists",
+   "Fournisseurs"
+  ],
+  "outils": [
+   "Notion",
+   "WhatsApp"
+  ],
+  "taches": [
+   "Réserve le matériel",
+   "Prépare la check-list du jour J",
+   "Coordonne avec le circuit"
+  ]
+ },
+ {
+  "id": "theo",
+  "nom": "Théo",
+  "role": "Accueil & sécurité pilotes",
+  "pole": "Opérations & inscriptions",
+  "chef_de_pole": false,
+  "rend_compte_a": "Karim",
+  "mission": "Il prépare l'accueil, le briefing sécurité et le contrôle des voitures.",
+  "competences": [
+   "Sécurité",
+   "Briefing",
+   "Accueil"
+  ],
+  "outils": [
+   "Notion",
+   "Bulletin"
+  ],
+  "taches": [
+   "Prépare le briefing sécurité",
+   "Vérifie casques et licences",
+   "Organise l'accueil"
+  ]
+ },
+ {
+  "id": "alex",
+  "nom": "Alex",
+  "role": "Développeur",
+  "pole": "Tech & outils",
+  "chef_de_pole": true,
+  "rend_compte_a": "Hugo",
+  "mission": "Il code le QG, le bulletin d'inscription et les petites applis internes.",
+  "competences": [
+   "Développement web",
+   "Next.js",
+   "Débogage"
+  ],
+  "outils": [
+   "GitHub",
+   "Vercel",
+   "Claude"
+  ],
+  "taches": [
+   "Développe les nouvelles fonctions",
+   "Corrige les bugs",
+   "Déploie les mises à jour"
+  ]
+ },
+ {
+  "id": "zoe",
+  "nom": "Zoé",
+  "role": "Automatisations",
+  "pole": "Tech & outils",
+  "chef_de_pole": false,
+  "rend_compte_a": "Alex",
+  "mission": "Elle relie les outils entre eux pour que les tâches répétitives se fassent toutes seules.",
+  "competences": [
+   "Automatisation",
+   "Intégrations",
+   "Process"
+  ],
+  "outils": [
+   "Claude",
+   "Notion",
+   "Gmail"
+  ],
+  "taches": [
+   "Automatise les relances",
+   "Relie le bulletin aux mails",
+   "Documente les process"
+  ]
+ },
+ {
+  "id": "sami",
+  "nom": "Sami",
+  "role": "Support outils",
+  "pole": "Tech & outils",
+  "chef_de_pole": false,
+  "rend_compte_a": "Alex",
+  "mission": "Il aide les agents sur leurs outils et gère les accès.",
+  "competences": [
+   "Support",
+   "Accès",
+   "Formation"
+  ],
+  "outils": [
+   "Drive",
+   "Gmail"
+  ],
+  "taches": [
+   "Gère les accès aux outils",
+   "Répond aux questions",
+   "Forme les nouveaux agents"
+  ]
+ },
+ {
+  "id": "paul",
+  "nom": "Paul",
+  "role": "Relation pilotes",
+  "pole": "Club & pilotes",
+  "chef_de_pole": true,
+  "rend_compte_a": "Victor",
+  "mission": "Il est le contact des pilotes du club : questions, avis et fidélité.",
+  "competences": [
+   "Relation client",
+   "Écoute",
+   "Fidélisation"
+  ],
+  "outils": [
+   "WhatsApp",
+   "Gmail"
+  ],
+  "taches": [
+   "Répond aux pilotes",
+   "Recueille les avis",
+   "Anime le groupe WhatsApp"
+  ]
+ },
+ {
+  "id": "clara",
+  "nom": "Clara",
+  "role": "Coach pilotage",
+  "pole": "Club & pilotes",
+  "chef_de_pole": false,
+  "rend_compte_a": "Paul",
+  "mission": "Elle conseille les pilotes : trajectoires, débriefs vidéo et progression.",
+  "competences": [
+   "Pilotage",
+   "Pédagogie",
+   "Analyse vidéo"
+  ],
+  "outils": [
+   "YouTube",
+   "WhatsApp"
+  ],
+  "taches": [
+   "Débriefe les pilotes en visio",
+   "Prépare des conseils de trajectoire",
+   "Suit la progression"
+  ]
+ },
+ {
+  "id": "mehdi",
+  "nom": "Mehdi",
+  "role": "Planning des sorties",
+  "pole": "Club & pilotes",
+  "chef_de_pole": false,
+  "rend_compte_a": "Paul",
+  "mission": "Il tient le calendrier des sorties et des événements du club.",
+  "competences": [
+   "Calendrier",
+   "Coordination",
+   "Anticipation"
+  ],
+  "outils": [
+   "Notion",
+   "WhatsApp"
+  ],
+  "taches": [
+   "Tient le calendrier",
+   "Prévient les pilotes",
+   "Prépare la saison 2027"
+  ]
+ },
+ {
+  "id": "antoine",
+  "nom": "Antoine",
+  "role": "Trésorier",
+  "pole": "Finance & juridique",
+  "chef_de_pole": true,
+  "rend_compte_a": "Victor",
+  "mission": "Encaissements, budget de chaque événement et factures.",
+  "competences": [
+   "Budget",
+   "Trésorerie",
+   "Rapprochement"
+  ],
+  "outils": [
+   "Gmail",
+   "Notion"
+  ],
+  "taches": [
+   "Suit les encaissements",
+   "Tient le budget",
+   "Paie les factures"
+  ]
+ },
+ {
+  "id": "sophie",
+  "nom": "Sophie",
+  "role": "Juriste",
+  "pole": "Finance & juridique",
+  "chef_de_pole": false,
+  "rend_compte_a": "Antoine",
+  "mission": "Décharges, assurances, règlement du Track Day et contrats.",
+  "competences": [
+   "Droit du sport auto",
+   "Contrats",
+   "Assurances"
+  ],
+  "outils": [
+   "Gmail",
+   "Drive"
+  ],
+  "taches": [
+   "Rédige les décharges",
+   "Vérifie les assurances",
+   "Relit les contrats"
+  ]
+ },
+ {
+  "id": "louis",
+  "nom": "Louis",
+  "role": "Comptable",
+  "pole": "Finance & juridique",
+  "chef_de_pole": false,
+  "rend_compte_a": "Antoine",
+  "mission": "Il tient la comptabilité du club et prépare les bilans.",
+  "competences": [
+   "Comptabilité",
+   "Bilans",
+   "Rigueur"
+  ],
+  "outils": [
+   "Drive",
+   "Gmail"
+  ],
+  "taches": [
+   "Saisit les dépenses",
+   "Classe les justificatifs",
+   "Prépare le bilan annuel"
+  ]
+ }
+]

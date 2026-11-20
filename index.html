@@ -139,12 +139,70 @@ html.nuit{background:#0c1b44}
 #liste .row small{display:block;font-size:12px;color:#8a93ab}#liste .row .dot{margin-left:auto;font-size:11px;color:#0f7a3a;white-space:nowrap}#liste .row .dot.mv{color:#a25a00}#liste .row .dot.rv{color:#0b7373}
 #liste p{font-size:14.5px;line-height:1.45}#liste .cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 #liste .cards a{display:block;background:#f1f4fa;border-radius:10px;padding:10px;text-decoration:none;color:#0a1838;font-size:13px;line-height:1.35}#liste .cards a:hover{background:#e6ecf7}#liste .cards a b{display:block;font-size:14px;margin-bottom:2px}
+/* ---------- v9 : panneau Missions ---------- */
+#mis{position:absolute;right:76px;top:110px;width:900px;height:770px;padding:0;display:none;z-index:7;overflow:hidden;align-items:stretch;background:#fff}
+#mis.show{display:grid;grid-template-columns:350px 1fr;animation:in .25s}
+#mis .x{position:absolute;right:12px;top:10px;border:0;background:none;font-size:22px;cursor:pointer;color:#8a93ab;z-index:2}
+#mis .col{display:flex;flex-direction:column;min-height:0}
+#mis .left{border-right:1px solid #e6eaf2;background:#f8f9fc;border-radius:16px 0 0 16px}
+#mis .hd{padding:20px 18px 10px}#mis h2{font:700 26px Mont}#mis .sub{font-size:13px;color:#8a93ab;margin-top:2px}
+#msync{display:flex;align-items:center;gap:6px;font-size:11.5px;color:#8a93ab;margin-top:8px;min-height:22px}#msync button{border:0;background:#eef1f7;border-radius:7px;cursor:pointer;font-size:13px;padding:2px 7px;color:#5b6584}#msync button:hover{background:#e2e8f4}
+#mis .tabs{display:flex;gap:2px;padding:0 12px 10px}
+#mis .tabs button{border:0;background:none;font:12px Mont;padding:6px 8px;white-space:nowrap;border-radius:8px;color:#5b6584;cursor:pointer}
+#mis .tabs button.on{background:var(--navy);color:#fff}#mis .tabs button em{font-style:normal;font-size:10px;margin-left:4px;opacity:.75}
+#mis .lst{overflow:auto;padding:0 10px 14px;scrollbar-width:thin;flex:1}
+#mis .it{display:flex;gap:10px;width:100%;border:0;background:none;text-align:left;padding:10px 8px;border-radius:11px;cursor:pointer;font:13px Mont;color:#0a1838;align-items:flex-start;position:relative}
+#mis .it:hover{background:#eef1f7}#mis .it.on{background:#fff;box-shadow:0 2px 10px rgba(10,24,56,.08)}
+#mis .it canvas{position:static;width:34px;height:34px;border-radius:50%;image-rendering:pixelated;flex:none;background:#eef1f7}
+#mis .it .t{font-size:13.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#mis .it small{display:block;font-size:11.5px;color:#8a93ab;margin-top:3px}
+#mis .it .new{position:absolute;left:4px;top:8px;width:8px;height:8px;border-radius:50%;background:var(--red)}
+.pill{display:inline-flex;align-items:center;gap:5px;font:700 10.5px Mont;letter-spacing:.04em;padding:3px 8px;border-radius:20px;white-space:nowrap}
+.pill.att{background:#e8edf7;color:#475569}.pill.run{background:#fff1dc;color:#a25a00}.pill.val{background:#ffe1e3;color:#c0141f}.pill.ok{background:#dcf5e5;color:#0f7a3a}
+.pill.run::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.25}}
+#mis .right{overflow:auto;scrollbar-width:thin;padding:22px 26px 20px}
+#mis .rt{font:700 21px Mont;line-height:1.25;padding-right:30px}
+#mis .who{display:flex;align-items:center;gap:10px;margin:12px 0 4px;font-size:13px;color:#5b6584}
+#mis .who canvas{position:static;width:30px;height:30px;border-radius:50%;image-rendering:pixelated;background:#eef1f7}
+#mis .who b{color:#0a1838;cursor:pointer}#mis .who b:hover{text-decoration:underline}
+#mis .steps{display:flex;gap:0;margin:14px 0 6px;font-size:11.5px;color:#8a93ab}
+#mis .steps div{flex:1;border-top:3px solid #e6eaf2;padding-top:6px;margin-right:4px}
+#mis .steps div.d{border-color:#0f7a3a;color:#0a1838}#mis .steps div.c{border-color:#f2a516;color:#0a1838}
+#mis .steps b{display:block;font-size:12px}
+#mis .res{background:#f8f9fc;border:1px solid #e6eaf2;border-radius:12px;padding:16px 18px;margin-top:14px;font-size:14px;line-height:1.55;color:#1b2236}
+#mis .res h5{font:700 11px Mont;letter-spacing:.08em;color:#8a93ab;margin:14px 0 6px}#mis .res h5:first-child{margin-top:0}
+#mis .res .post{background:#fff;border-radius:10px;padding:10px 12px;margin:8px 0;border-left:4px solid var(--red)}
+#mis .res .post b{display:block;font-size:12px;color:#8a93ab;margin-bottom:3px}
+#mis .res table{width:100%;border-collapse:collapse;font-size:13px}#mis .res td,#mis .res th{text-align:left;padding:6px 6px;border-bottom:1px solid #e6eaf2}#mis .res th{font-size:11px;color:#8a93ab;letter-spacing:.05em}
+#mis .res td.n{text-align:right;font-variant-numeric:tabular-nums}
+#mis .res .tot td{font-weight:700;border-bottom:0}
+#mis .res ul{padding-left:18px}#mis .res li{margin:3px 0}
+#mis .prog{height:8px;background:#e6eaf2;border-radius:6px;overflow:hidden;margin:10px 0 4px}#mis .prog i{display:block;height:100%;background:linear-gradient(90deg,#f2a516,#f27a16)}
+#mis .fil{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+#mis .fil a{font-size:12.5px;background:#eef1f7;border-radius:9px;padding:7px 10px;color:#0a1838;text-decoration:none}#mis .fil a:hover{background:#e2e8f4}
+#mis .act{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+#mis .act button{border:0;font:700 13px Mont;padding:10px 14px;border-radius:10px;cursor:pointer;background:#eef1f7;color:#0a1838}
+#mis .act button:hover{background:#e2e8f4}#mis .act button.ok{background:#0f7a3a;color:#fff}#mis .act button.ok:hover{background:#0c6630}
+#mis .act button.dis{opacity:.4;cursor:default}
+#mis .fb{font-size:12.5px;color:#0f7a3a;margin-top:8px;min-height:16px}
+#mis .empty{color:#8a93ab;font-size:14px;padding:30px 10px;text-align:center}
+.nav button .cnt{background:var(--red);color:#fff}
+#mis .res h4{font:700 16px Mont;margin:14px 0 6px}#mis .res h4:first-child{margin-top:0}#mis .res p{margin:6px 0}#mis .res hr{border:0;border-top:1px solid #e6eaf2;margin:12px 0}
+#mis .res code{background:#eef1f7;border-radius:4px;padding:0 4px;font-size:13px}#mis .res ol{padding-left:20px}#mis .res a{color:#2459e0}
+#mis .ask{font-size:13px;color:#5b6584;background:#fff;border:1px dashed #d6dcea;border-radius:10px;padding:8px 12px;margin-top:12px;white-space:pre-wrap}#mis .ask b{display:block;font:700 10.5px Mont;letter-spacing:.08em;color:#8a93ab;margin-bottom:2px}
+#mis .rtbox{display:none;margin-top:12px;gap:8px;flex-direction:column}#mis .rtbox.show{display:flex}
+#mis .rtbox textarea{width:100%;min-height:80px;border:1px solid #d6dcea;border-radius:10px;padding:10px;font:14px Mont;color:#0a1838;resize:vertical;outline:none}
+#mis .rtbox button,#mis .codebox button{align-self:flex-start;border:0;font:700 13px Mont;padding:10px 14px;border-radius:10px;cursor:pointer;background:#0f7a3a;color:#fff}
+#mis .codebox{margin-top:150px;display:flex;flex-direction:column;gap:12px;max-width:380px}#mis .codebox p{font-size:14px;color:#5b6584;line-height:1.45}
+#mis .codebox input{border:1px solid #d6dcea;border-radius:10px;padding:12px;font:15px Mont;outline:none}
+#go:disabled{opacity:.6}
 </style>
 </head><body>
 <canvas id="lo" width="800" height="490"></canvas>
 <canvas id="c" width="1920" height="1080"></canvas>
 
-<div class="chip nav"><div class="logo" id="home" title="Vue d'ensemble"><img src="logo-blanc.png"><b>QG</b></div><button class="on" id="nvue" title="Revenir à la vue d'ensemble">Open space</button><button id="nteam" title="Voir les 32 agents">Équipe<em>32</em></button><button id="nbrain" title="Ce que partagent tous les agents">Cerveau</button><a id="nins" href="https://claude.ai/artifact/CzcRGvsPMh9eSrui25NGzR" target="_blank" rel="noopener" title="Ouvrir le bulletin d'inscription">Inscriptions ↗</a></div>
+<div class="chip nav"><div class="logo" id="home" title="Vue d'ensemble"><img src="logo-blanc.png"><b>QG</b></div><button class="on" id="nvue" title="Revenir à la vue d'ensemble">Open space</button><button id="nteam" title="Voir les 32 agents">Équipe<em>32</em></button><button id="nbrain" title="Ce que partagent tous les agents">Cerveau</button><button id="nmis" title="Les missions confiées et leurs résultats">Missions</button><a id="nins" href="https://claude.ai/artifact/CzcRGvsPMh9eSrui25NGzR" target="_blank" rel="noopener" title="Ouvrir le bulletin d'inscription">Inscriptions ↗</a></div>
 <div class="chip tools" id="apps"></div>
 <div class="chip" id="tp"><button class="x" id="tpx">×</button><div class="hd"><div class="lg" id="tpl"></div><div><h2 id="tpn"></h2><div class="st" id="tps"></div></div></div><div><h4>À QUOI IL SERT AU QG</h4><p id="tpj"></p></div><div><h4>UTILISÉ PAR</h4><div class="who" id="tpw"></div></div><a class="open" id="tpo" target="_blank" rel="noopener"></a></div>
 <div class="chip stat"><input id="q" placeholder="Chercher un agent…" autocomplete="off"><i></i><b id="nb">30</b> au poste<button id="dn" title="Jour / nuit"></button></div>
@@ -173,6 +231,11 @@ html.nuit{background:#0c1b44}
   <div><h4>TÂCHES HABITUELLES</h4><ul id="ft"></ul></div>
   <div><h4 id="feh">SON ÉQUIPE</h4><div class="team" id="fe"></div></div>
   <div class="btns"><button class="b1" id="fm1">Lui confier une mission</button><button class="b2" id="fm2">Voir le pôle</button></div>
+</div>
+<div class="chip" id="mis"><button class="x" id="mx" title="Fermer">×</button>
+ <div class="col left"><div class="hd"><h2>Missions</h2><div class="sub">Ce que tu as confié, et ce que les agents ont livré</div><div id="msync"></div></div>
+  <div class="tabs" id="mtabs"></div><div class="lst" id="mlst"></div></div>
+ <div class="col right" id="mdet"></div>
 </div>
 <div class="chip" id="liste"><button class="x" id="lx">×</button><div id="lc"></div></div>
 <div class="hint">Clique sur un agent pour voir sa fiche · glisse pour te déplacer · molette pour zoomer</div>
@@ -782,8 +845,6 @@ $('fe').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ope
 const mi=$('mi');
 $('fm1').onclick=()=>{const p=FMODE==='a'?SEL:chefOf(PSEL);mi.value=`@${p.n} `;mi.focus()};
 $('fm2').onclick=()=>{if(FMODE==='a')openPole(SEL.p);else focusZone(PSEL)};
-$('go').onclick=()=>{const v=mi.value.trim();if(!v)return;const m=v.match(/^@(\S+)\s*(.*)$/);const to=m&&byName(m[1])?byName(m[1]):PB.victor;const txt=m&&byName(m[1])?m[2]:v;
-  pushEv(`<b>Toi</b> → <b>${to.n}</b> : ${txt||'nouvelle mission'}`);OVR={t:to===PB.victor?'Mission reçue : '+(txt.length>34?txt.slice(0,34)+'…':txt):'Confie la mission à '+to.n,t0:T};mi.value=''};
 mi.addEventListener('keydown',e=>{if(e.key==='Enter')$('go').click()});
 // recherche d'agent
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
@@ -808,6 +869,115 @@ addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='
 let last=performance.now();
 function loop(now){const dt=Math.max(0,Math.min(.1,(now-last)/1000));last=now;T+=dt;FR++;if(OVR&&T-OVR.t0>7)OVR=null;step(dt);frame();stepCam();tickRelay();drawUI();tickHUD(T);requestAnimationFrame(loop)}
 requestAnimationFrame(loop);
+// ---------- Missions : confiées dans le QG, réalisées par Claude, résultats ici ----------
+// Les missions sont des issues GitHub (étiquette « mission »). Voir api/missions.js et missions/INSTRUCTIONS.md.
+const GH_REPO='enzdbg-design/qg-vts';
+const ST={attente:['En attente','att'],cours:['En cours','run'],valider:['À valider','val'],validee:['Validée','ok']};
+let MIS=[],MTAB='all',MSEL=null,MMODE=null,MERR='',MUPD=null,MBUSY=0;const mis=$('mis');
+const lsg=k=>{try{return localStorage.getItem(k)||''}catch(e){return ''}},lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// passes de Claude : chaque heure de 8 h à 23 h (heure de Paris)
+function nextPass(){const h=new Date().getHours()+1;return h>=8&&h<=23?h+' h':'8 h du matin'}
+// petit rendu Markdown sûr (texte échappé d'abord)
+function md(src){const inl=t=>esc(t).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g,'$1<i>$2</i>').replace(/`([^`]+)`/g,'<code>$1</code>')
+   .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,(m,a,u)=>`<a href="${u.replace(/&amp;/g,'&').replace(/"/g,'%22')}" target="_blank" rel="noopener">${a}</a>`);
+  const L=String(src||'').replace(/\r/g,'').split('\n');let o='',i=0;
+  while(i<L.length){const l=L[i];
+    if(/^\s*$/.test(l)){i++;continue}
+    let m=l.match(/^(#{1,4})\s+(.*)/);if(m){o+=m[1].length<=2?`<h4>${inl(m[2])}</h4>`:`<h5>${inl(m[2]).toUpperCase()}</h5>`;i++;continue}
+    if(/^\s*(---|\*\*\*)\s*$/.test(l)){o+='<hr>';i++;continue}
+    if(/^\s*\|/.test(l)){const rows=[];while(i<L.length&&/^\s*\|/.test(L[i])){rows.push(L[i]);i++}
+      const cells=r=>r.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim());let h=null,b=rows;if(rows[1]&&/^[\s|:-]+$/.test(rows[1])){h=cells(rows[0]);b=rows.slice(2)}
+      o+='<table>'+(h?'<tr>'+h.map(c=>`<th>${inl(c)}</th>`).join('')+'</tr>':'')+b.map(r=>'<tr>'+cells(r).map(c=>`<td>${inl(c)}</td>`).join('')+'</tr>').join('')+'</table>';continue}
+    if(/^\s*([-*•]|\d+[.)])\s+/.test(l)){const ol=/^\s*\d/.test(l);let it='';while(i<L.length&&/^\s*([-*•]|\d+[.)])\s+/.test(L[i])){it+=`<li>${inl(L[i].replace(/^\s*([-*•]|\d+[.)])\s+/,''))}</li>`;i++}o+=ol?`<ol>${it}</ol>`:`<ul>${it}</ul>`;continue}
+    if(/^\s*>/.test(l)){let q='';while(i<L.length&&/^\s*>/.test(L[i])){q+=inl(L[i].replace(/^\s*>\s?/,''))+'<br>';i++}o+=`<div class="post">${q}</div>`;continue}
+    let p=[];while(i<L.length&&!/^\s*$/.test(L[i])&&!/^(#{1,4}\s|\s*\||\s*([-*•]|\d+[.)])\s+|\s*>)/.test(L[i])){p.push(inl(L[i]));i++}o+=`<p>${p.join('<br>')}</p>`}
+  return o}
+const fmtD=iso=>{if(!iso)return '';const d=new Date(iso),n=new Date();const hm=d.getHours()+':'+String(d.getMinutes()).padStart(2,'0');
+  const day=Math.round((new Date(n.toDateString())-new Date(d.toDateString()))/864e5);return day===0?"Aujourd'hui · "+hm:day===1?'Hier · '+hm:d.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})+' · '+hm};
+function toUI(x){const a=PB[x.agent]?x.agent:'victor',p=PB[a];const s=ST[x.statut]?x.statut:'attente';const seen=+lsg('qg-vu-'+x.n)||0;
+  const st=x.etapes&&x.etapes.length?x.etapes.slice(0,4).map(e=>Array.isArray(e)?e:[e.etape||'',e.qui||'']):[['Reçue','Toi'],['Confiée',p.n],['Réalisation',s==='attente'?'—':p.n],['Livraison',s==='valider'||s==='validee'?'Prête':'—']];
+  let r=x.resultat?md(x.resultat):'';
+  if(s==='attente')r=(x.retouches&&x.retouches.length?`<h5>RETOUCHE DEMANDÉE</h5><p>${esc(x.retouches[x.retouches.length-1].texte)}</p>`:'')+`<h5>EN FILE D'ATTENTE</h5><p>${a==='victor'?'Victor la confiera au bon pôle':esc(p.n)+' la prendra'} à la prochaine passe de Claude, vers <b>${nextPass()}</b>. Le résultat arrivera ici avec le statut « À valider ».</p>`+(r?'<h5>VERSION PRÉCÉDENTE</h5>'+r:'');
+  if(s==='cours'&&!x.resultat)r=`<h5>EN COURS</h5><p>${esc(p.n)} travaille dessus.</p>`+(x.avancement?`<div class="prog"><i style="width:${Math.max(5,Math.min(100,+x.avancement||0))}%"></i></div>`:'');
+  return {id:String(x.n),n:x.n,t:x.titre,txt:x.texte,a,eq:(x.equipe||[]).filter(i=>PB[i]&&i!==a),d:fmtD(x.cree),s,st,r,raw:x.resultat||'',
+    f:(x.liens||[]).filter(l=>Array.isArray(l)&&/^https?:\/\//.test(l[1])).map(([n,u])=>[n,u]),nw:s==='valider'&&x.livre&&new Date(x.livre).getTime()>seen}}
+// ---- accès aux données : API du QG (Vercel), sinon lecture publique GitHub ----
+async function api(method,body){const r=await fetch('/api/missions',{method,headers:{'Content-Type':'application/json','x-qg-code':lsg('qg-code')},body:body?JSON.stringify(body):undefined});
+  let j={};try{j=await r.json()}catch(e){}if(!r.ok)throw Object.assign(new Error(j.erreur||('HTTP '+r.status)),{status:r.status,code:j.erreur});return j}
+async function publicList(){const r=await fetch(`https://api.github.com/repos/${GH_REPO}/issues?labels=mission&state=all&per_page=40`);if(!r.ok)throw new Error('GitHub '+r.status);const I=await r.json();
+  return Promise.all(I.filter(i=>!i.pull_request).map(async i=>{const lab=i.labels.map(l=>l.name);const s=['attente','cours','valider','validee'].find(x=>lab.includes('statut:'+x))||(i.state==='closed'?'validee':'attente');
+    let C=[];if(i.comments)C=await fetch(i.comments_url+'?per_page=50').then(r=>r.ok?r.json():[]).catch(()=>[]);
+    const mt=(t,tag)=>{const m=(t||'').match(new RegExp('<!--\\s*'+tag+'\\s*(\\{[\\s\\S]*?\\})\\s*-->'));try{return m?JSON.parse(m[1]):{}}catch(e){return {}}},sp=t=>(t||'').replace(/<!--[\s\S]*?-->/g,'').replace(/\n*---\s*\n_Generated by \[Claude Code\]\([^)]*\)_\s*$/,'').trim();
+    const R=C.filter(c=>/^\s*<!--\s*resultat/.test(c.body)),last=R[R.length-1],lm=last?mt(last.body,'infos'):{},m=mt(i.body,'qg');
+    return {n:i.number,titre:i.title,texte:m.texte||sp(i.body),agent:m.agent||'victor',statut:s,cree:i.created_at,resultat:last?sp(last.body):'',livre:last?last.created_at:null,equipe:lm.equipe,etapes:lm.etapes,liens:lm.liens,avancement:lm.avancement,
+      retouches:C.filter(c=>/^\s*<!--\s*retouche/.test(c.body)).map(c=>({texte:sp(c.body)}))}}))}
+async function loadMis(){if(MBUSY)return;MBUSY=1;try{
+    const keep=F=>{const P=MIS.filter(m=>m.pend&&Date.now()-m.pend<300000&&!F.some(f=>f.n===m.n));return [...P,...F]};
+    try{const j=await api('GET');MMODE='api';MIS=keep(j.missions.map(toUI));MERR=''}
+    catch(e){if(e.status===401){MMODE='code';MERR=lsg('qg-code')?'Code incorrect.':''}
+      else{MMODE='public';try{MIS=keep((await publicList()).map(toUI));MERR=''}catch(e2){MERR='Impossible de lire les missions pour le moment ('+e2.message+').'}}}
+    MUPD=new Date()}finally{MBUSY=0}misCount();const ae=document.activeElement;if(mis.classList.contains('show')&&!(ae&&mis.contains(ae)&&/TEXTAREA|INPUT/.test(ae.tagName))&&!($('mrt')&&$('mrt').classList.contains('show')))renderMis()}
+function misCount(){const n=MIS.filter(m=>m.s==='valider').length;$('nmis').innerHTML=`Missions${n?`<em class="cnt">${n}</em>`:''}`}
+function renderMis(){
+  const inRun=m=>m.s==='attente'||m.s==='cours';
+  const tabs=[['all','Toutes'],['run','En cours'],['valider','À valider'],['validee','Validées']];
+  $('mtabs').innerHTML=tabs.map(([k,n])=>`<button data-k="${k}" class="${MTAB===k?'on':''}">${n}<em>${k==='all'?MIS.length:MIS.filter(m=>k==='run'?inRun(m):m.s===k).length}</em></button>`).join('');
+  const L=MIS.filter(m=>MTAB==='all'||(MTAB==='run'?inRun(m):m.s===MTAB));
+  $('msync').innerHTML=MMODE==='code'?'':`<span>${MMODE==='api'?'Relié à GitHub':'Lecture publique GitHub'}${MUPD?' · '+MUPD.getHours()+':'+String(MUPD.getMinutes()).padStart(2,'0'):''}</span><button id="mref" title="Actualiser">⟳</button>`;
+  $('mlst').innerHTML=MMODE==='code'?'':L.length?L.map(m=>{const p=PB[m.a],[sn,sk]=ST[m.s];return `<button class="it ${MSEL===m.id?'on':''}" data-m="${m.id}">${m.nw?'<i class="new"></i>':''}<canvas width="14" height="14" data-av="${m.a}"></canvas><span style="flex:1;min-width:0"><span class="t">${esc(m.t)}</span><small><b style="color:${p.z.c}">${p.n}</b> · ${m.d}</small><span class="pill ${sk}" style="margin-top:6px">${sn.toUpperCase()}</span></span></button>`}).join('')
+    :`<div class="empty">${MERR?esc(MERR):MIS.length?'Rien ici pour l\'instant.':'Aucune mission pour l\'instant.<br>Écris-en une dans la barre en bas, puis LANCER.'}</div>`;
+  $('mlst').querySelectorAll('canvas[data-av]').forEach(cv=>drawAv(cv,PB[cv.dataset.av],0));
+  if(MMODE==='code'){$('mdet').innerHTML=`<div class="codebox"><div class="rt">Code du QG</div><p>Tes missions sont privées. Entre le code que tu as choisi (QG_CODE sur Vercel). Il reste enregistré sur cet appareil.</p>
+     <input id="mcode" type="password" placeholder="Ton code" autocomplete="current-password"><button class="ok" id="mcodeok">Ouvrir</button><div class="fb" style="color:#c0141f">${esc(MERR)}</div></div>`;setTimeout(()=>$('mcode')&&$('mcode').focus(),50);return}
+  const m=MIS.find(x=>x.id===MSEL);if(!m){$('mdet').innerHTML=`<div class="empty" style="margin-top:200px">${MIS.length?'Choisis une mission à gauche pour voir son résultat.':'Tes missions et leurs résultats apparaîtront ici.'}</div>`;return}
+  const p=PB[m.a],[sn,sk]=ST[m.s];const done={attente:0,cours:2,valider:4,validee:4}[m.s];const ready=m.s==='valider'||m.s==='validee';
+  $('mdet').innerHTML=`<div class="rt">${esc(m.t)}</div>
+   <div class="who"><canvas width="14" height="14" data-av="${m.a}"></canvas><span>Confiée à <b data-id="${m.a}">${p.n}</b> · ${p.role}${m.eq.length?' · avec '+m.eq.map(i=>`<b data-id="${i}">${PB[i].n}</b>`).join(', '):''}<br><small style="color:#8a93ab">${m.d} · ${PO[p.p].n} · <a href="https://github.com/${GH_REPO}/issues/${m.n}" target="_blank" rel="noopener" style="color:#8a93ab">n°${m.n}</a></small></span><span class="pill ${sk}" style="margin-left:auto">${sn.toUpperCase()}</span></div>
+   <div class="steps">${m.st.map(([a,b],k)=>`<div class="${k<done?'d':k===done?'c':''}"><b>${esc(a)}</b>${esc(b)}</div>`).join('')}</div>
+   ${m.txt&&m.txt!==m.t?`<div class="ask"><b>TA DEMANDE</b>${esc(m.txt)}</div>`:''}
+   <div class="res">${m.r||'<p style="color:#8a93ab">Pas encore de résultat.</p>'}</div>
+   ${m.f.length?`<div class="fil">${m.f.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}</div>`:''}
+   <div class="act">${ready?`<button data-a="cp">Copier le résultat</button><button data-a="rt">Demander une retouche</button>${m.s==='valider'?'<button class="ok" data-a="ok">✓ Valider</button>':''}`:'<button class="dis" disabled>Résultat en préparation…</button>'}</div>
+   <div class="rtbox" id="mrt"><textarea id="mrtt" placeholder="Dis ce que tu veux changer…"></textarea><button class="ok" data-a="rts">Envoyer la retouche</button></div><div class="fb" id="mfb"></div>`;
+  $('mdet').querySelectorAll('canvas[data-av]').forEach(cv=>drawAv(cv,PB[cv.dataset.av],0));
+}
+function seeMis(m){if(m&&m.nw){m.nw=0;lss('qg-vu-'+m.n,Date.now())}}
+function openMis(id){closeAll();closeTool&&closeTool();if(id)MSEL=id;if(!MSEL&&MIS.length)MSEL=(MIS.find(m=>m.s==='valider')||MIS[0]).id;seeMis(MIS.find(x=>x.id===MSEL));renderMis();mis.classList.add('show');loadMis()}
+$('nmis').onclick=()=>mis.classList.contains('show')?mis.classList.remove('show'):openMis();
+$('mx').onclick=()=>mis.classList.remove('show');
+$('mtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){MTAB=b.dataset.k;renderMis()}});
+$('msync').addEventListener('click',e=>{if(e.target.id==='mref')loadMis()});
+$('mlst').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b){MSEL=b.dataset.m;seeMis(MIS.find(x=>x.id===MSEL));renderMis();misCount()}});
+$('mdet').addEventListener('keydown',e=>{if(e.target.id==='mcode'&&e.key==='Enter')$('mcodeok').click()});
+$('mdet').addEventListener('click',async e=>{
+  if(e.target.id==='mcodeok'){lss('qg-code',$('mcode').value.trim());MERR='';loadMis();return}
+  const who=e.target.closest('b[data-id]');if(who){mis.classList.remove('show');openFiche(PB[who.dataset.id],1);return}
+  const b=e.target.closest('button[data-a]');if(!b)return;const m=MIS.find(x=>x.id===MSEL);const fb=$('mfb');const A=b.dataset.a;
+  if(A==='cp'){const t=m.t+'\n\n'+m.raw;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>fb.textContent='Résultat copié.',()=>fb.textContent='Copie impossible ici : sélectionne le texte.');return}
+  if(A==='rt'){$('mrt').classList.add('show');$('mrtt').focus();return}
+  if(MMODE!=='api'){window.open(`https://github.com/${GH_REPO}/issues/${m.n}`,'_blank','noopener');fb.textContent=A==='ok'?'Sur GitHub : ferme la mission pour la valider.':'Sur GitHub : écris ta retouche en commentaire.';return}
+  b.disabled=true;try{
+    if(A==='ok'){await api('POST',{action:'valider',n:m.n});m.s='validee';pushEv(`<b>Toi</b> valides « ${esc(m.t.length>40?m.t.slice(0,40)+'…':m.t)} »`)}
+    if(A==='rts'){const t=$('mrtt').value.trim();if(!t){b.disabled=false;return}await api('POST',{action:'retouche',n:m.n,texte:t});m.s='attente';pushEv(`<b>Toi</b> demandes une retouche à <b>${PB[m.a].n}</b>`)}
+    MIS=MIS.map(x=>x.id===m.id?toUI({n:m.n,titre:m.t,texte:m.txt,agent:m.a,statut:m.s,resultat:m.raw,equipe:m.eq,liens:m.f,cree:null}):x);renderMis();misCount();loadMis()}
+  catch(err){b.disabled=false;fb.style.color='#c0141f';fb.textContent='Échec : '+err.message}});
+// LANCER : la mission part dans la file de Claude
+$('go').onclick=async()=>{const v=mi.value.trim();if(!v)return;const m=v.match(/^@(\S+)\s*(.*)$/);const to=m&&byName(m[1])?byName(m[1]):PB.victor;const txt=(m&&byName(m[1])?m[2]:v).trim();if(!txt)return;
+  const go=$('go');go.disabled=true;
+  try{const j=await api('POST',{action:'creer',agent:to.id,nom:`${to.n} (${to.role})`,texte:txt});mi.value='';
+    pushEv(`<b>Toi</b> → <b>${to.n}</b> : ${esc(txt.length>50?txt.slice(0,50)+'…':txt)}`);OVR={t:'Mission reçue · traitée vers '+nextPass(),t0:T};MTAB='all';MSEL=String(j.n);
+    MIS.unshift(Object.assign(toUI({n:j.n,titre:txt.length>90?txt.slice(0,88)+'…':txt,texte:txt,agent:to.id,statut:'attente',cree:new Date().toISOString()}),{pend:Date.now()}));openMis(String(j.n))}
+  catch(e){if(e.status===401){MMODE='code';MERR='';openMis();return}
+    // QG pas encore relié à GitHub côté Vercel : on ouvre la mission pré-remplie sur GitHub
+    const body=`<!-- qg ${JSON.stringify({agent:to.id,texte:txt})} -->\n**Mission confiée à ${to.n} (${to.role})** depuis le QG.\n\n${txt}`;
+    const u=`https://github.com/${GH_REPO}/issues/new?title=${encodeURIComponent(txt.length>90?txt.slice(0,88)+'…':txt)}&labels=${encodeURIComponent('mission,statut:attente')}&body=${encodeURIComponent(body)}`;
+    window.open(u,'_blank','noopener');mi.value='';OVR={t:'Valide la mission sur GitHub (bouton Create)',t0:T};pushEv(`<b>Toi</b> → <b>${to.n}</b> : ${esc(txt.length>40?txt.slice(0,40)+'…':txt)} · à créer sur GitHub`)}
+  finally{go.disabled=false}};
+new MutationObserver(()=>{if(fiche.classList.contains('show')||liste.classList.contains('show'))mis.classList.remove('show')}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['class']});
+addEventListener('keydown',e=>{if(e.key==='Escape')mis.classList.remove('show')});
+misCount();loadMis();setInterval(()=>{if(!document.hidden&&(MMODE==='api'||mis.classList.contains('show')))loadMis()},120000);
+
 })();
 
 </script></body></html>
